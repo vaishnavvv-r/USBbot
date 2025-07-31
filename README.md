@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @USBbot
+- 👋 Hi, I’m Sai Krishnan R
 - 👀 I’m interested in AI,Deep learning,Web development 
-- 🌱 I’m currently learning Java,Python,Java Script
+- 🌱 I’m currently on the path to self learn AI/ML
 - 📫 How to reach me sai.krishna7663@gmail.com
 
 <!---
